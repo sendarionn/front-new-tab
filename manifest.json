@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "front-new-tab",
+  "version": "1.0.0",
+  "description": "新しく開いたタブへ自動で移動します",
+  "background": {
+    "service_worker": "background.js"
+  }
+}
