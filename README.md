@@ -2,8 +2,6 @@
 
 新しいタブが開かれたとき、そのタブへ自動で移動するChrome拡張機能
 
-コードは Codex を使用して作成
-
 ## インストール
 
 1. Chromeで `chrome://extensions` を開く
